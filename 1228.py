@@ -1,7 +1,7 @@
 from google import genai
 
 client = genai.Client(api_key=open("key.txt").read().strip())
-style = "俏皮"
+style = "脾氣"
 P = input("你的問題是:")
 with open("info.txt", "r", encoding="utf-8") as f:
     book = f.read()
